@@ -1,0 +1,324 @@
+{
+  "nav": {
+    "about": "About us",
+    "stacks": "Technologies",
+    "cases": "Cases",
+    "projects": "Projects",
+    "contacts": "Contacts"
+  },
+  "banner": {
+    "infoTitle": "Business works with us",
+    "subTitle": "Creating high-quality fintech solutions since 2009",
+    "bannerListItems": [
+      "Online solution for payments and money transfers. Quick integration with SBP functionality",
+      "Two-factor authentication and transaction authorization solution for banks",
+      "E-commerce platform for payment acceptance",
+      "Software for biometric transaction authentication. Works with ACS",
+      "Authentication via 3D-Secure protocol for issuing banks and processing centers"
+    ]
+  },
+  "partners": {
+    "description": "We work with companies, products, and projects in e-commerce, B2B/B2C/C2C interaction. We create custom solutions."
+  },
+  "cases": {
+    "images": [
+      "mug-round.svg",
+      "ic_mosru.svg",
+      "ic_sber.svg",
+      "ic_mastercard.svg",
+      "ic_mts.svg",
+      "ic_bank_gruzii.svg"
+    ],
+    "title": "Custom Development Cases",
+    "projects": {
+      "smartCity": {
+        "title": "My Smart City",
+        "description": "Application combining Moscow city services and VTB Bank services"
+      },
+      "mosRu": {
+        "title": "MOS.RU",
+        "description": "Unified payment gateway"
+      },
+      "sberbank": {
+        "title": "Sberbank",
+        "description": "SMS messaging service"
+      },
+      "mastercard": {
+        "title": "MasterCard",
+        "description": "Card payments for trade and service enterprises services"
+      },
+      "mts": {
+        "title": "MTS. Easy Payment",
+        "description": "E-Commerce Platform"
+      },
+      "georgiaBank": {
+        "title": "Bank of Georgia",
+        "description": "Apple Pay payment system support"
+      }
+    }
+  },
+  "projects": {
+    "web": "Web  •  Api",
+    "pdf-btn": "Download pdf presentation",
+    "title": "Projects",
+    "desc": "We have completed more than 100 projects and implemented more than 30 unique solutions in 20 years.",
+    "showInfo": "Show more info",
+    "hideInfo": "Hide info",
+    "productItems": {
+      "PGA": {
+        "title": "PayGuide Acquirer",
+        "desc": "2-factor authentication and transaction authorization solution for acquiring banks.",
+        "sections": [
+          {
+            "title": "PayGuide Acquirer includes 3DS Server and Merchant Plug-In (MPI) certified and approved by:",
+            "list": [
+              "EMVCo (3DS ver 2.2)",
+              "Visa",
+              "MasterCard",
+              "MIR",
+              "American Express",
+              "Union Pay"
+            ]
+          },
+          {
+            "title": "PayGuide Acquirer software features:",
+            "list": [
+              "Unlimited number of Merchants",
+              "Support of several Acquiring Banks",
+              "Support cardholder, BIN or card range level configurations",
+              "Flexible integration with processing center (ISO8583 or another protocol)",
+              "User-friendly administration interface in the form of a web based application",
+              "Merchant console",
+              "API interface for Merchants"
+            ]
+          },
+          {
+            "title": "Personal account functionalities:",
+            "list": [
+              "Making payments from an account to bank cards",
+              "Control of the account balance",
+              "View of the history of operations with all data",
+              "Export data to CSV"
+            ]
+          }
+        ]
+      },
+
+      "PGI": {
+        "title": "PayGuide Issuer",
+        "desc": "3D-Secure authentication for issuing banks and processing centers.",
+        "sections": [
+          {
+            "title": "PayGuide Issuer includes Access Control Server (ACS) certified by:",
+            "list": [
+              "EMVCo (3DS ver 2.2)",
+              "Visa",
+              "MasterCard",
+              "MIR",
+              "JCB",
+              "American Express",
+              "Union Pay"
+            ]
+          },
+          {
+            "title": "PayGuide Issuer software features:",
+            "list": [
+              "Support multiple authentication methods",
+              "Support numerous card enrolment solutions ready to use",
+              "Support cardholder, BIN or card range level configurations",
+              "Several banks can be supported within one ACS",
+              "High-level performance and fault tolerance",
+              "Provide important security features for data and user access protection, including HSM based database encryption",
+              "Include online ACS admin tool to follow operations online, on transactions, cardholders, users",
+              "Support multi-language options for authentication and for ACS admin tool",
+              "Easy installation and maintenance"
+            ]
+          },
+          {
+            "title": "Card enrolment options:",
+            "list": [
+              "ACS admin online interface for individual card enrolment",
+              "Batch file enrolment for mass card enrolment",
+              "Online enrolment on the Bank website",
+              "Online enrolment during shopping"
+            ]
+          },
+          {
+            "title": "Authentication options:",
+            "list": [
+              "One Time Password sent via SMS",
+              "Combination of One Time and Permanent Passwords",
+              "Authentication through external systems (hardware tokens, Issuer proprietary systems)",
+              "Biometric authentication via mobile app (dedicated App and SDK for Issuer mobile banking)",
+              "Risk-based authentication"
+            ]
+          },
+          {
+            "title": "Risk-based authentication:",
+            "list": [
+              "Based on current transaction data analysis",
+              "Using transaction history (transaction value only)",
+              "API to an external risk scoring system"
+            ]
+          }
+        ]
+      },
+
+      "MAS": {
+        "title": "Mobile Authentication Solution (MAS)",
+        "desc": "Biometric authentication solution for secure transaction confirmation.",
+        "sections": [
+          {
+            "title": "MAS software features:",
+            "list": [
+              "Application is invoked by PUSH message",
+              "Client confirms purchase using biometrics and/or numeric password",
+              "Authentication in offline mode is possible when PUSH was not received",
+              "Integration with ACS from other suppliers"
+            ]
+          },
+          {
+            "title": "Implementation:",
+            "list": [
+              "MAS server platform communicates with ACS",
+              "Solution includes monofunctional mobile App with Bank branding or SDK library"
+            ]
+          },
+          {
+            "title": "Security:",
+            "list": [
+              "Secret key is stored in App in encoded form in secure area of phone memory",
+              "Mutual authentication between App and MAS using OCRA Challenge-Response algorithm",
+              "Keys are generated on MAS side using HSM"
+            ]
+          }
+        ]
+      }
+    }
+  },
+
+  "history": {
+    "aboutUs": "About us",
+    "aboutUsDescription": "We were the first to launch an SMS notification service for banking transactions. MTS Easy Payment - we conceived and implemented it. Since 2009, we have completed over 100 projects and 30 unique business solutions.",
+    "workApproach": "Approach",
+    "workApproachDescription1": "We combine a strategic approach with strong production capabilities. We use strategy to unite individual works and methodologies into comprehensive projects that benefit companies and transform them.",
+    "workApproachDescription2": "We immerse ourselves in the client's business, thoroughly understand their goals, and take on entire business areas. That's why we work with most clients for years."
+  },
+  "companyScore": {
+    "experience": {
+      "number": "15+",
+      "text": "years of experience"
+    },
+    "projects": {
+      "number": "100+",
+      "text": "successful projects"
+    },
+    "employees": {
+      "number": "30+",
+      "text": "employees on staff"
+    }
+  },
+  "specialist": {
+    "title": "We have specialists in:",
+    "analitics": "Analytics",
+    "design": "Design",
+    "develop": "Development",
+    "testing": "Testing",
+    "specialistDescriptions": [
+      "We strive for long-term relationships, immersing ourselves in the client's business world. This is our way of finding precise, elegant, and timely solutions.",
+      "We use the most modern tools and methodologies, starting from the commercial proposal through to implementation.",
+      "In our work, we follow Feature Driven Development - an iterative software development methodology (Agile)."
+    ]
+  },
+  "developCycle": {
+    "title": "Full development cycle",
+    "developCyclesItems": [
+      {
+        "title": "Business analytics",
+        "description": "Projects undergo detailed analysis using Sparx Systems Enterprise and the development of analytical documentation"
+      },
+      {
+        "title": "Design",
+        "description": "Our designers create stylish, intuitive, and well-thought-out interfaces for any mobile platforms"
+      },
+      {
+        "title": "Backend development",
+        "description": "Our products are distinguished by security, high performance, support for geo-clustering, and continuous integration"
+      },
+      {
+        "title": "Web / Mobile development",
+        "description": "We create high-quality web services and mobile applications for IOS, Android with a high level of protection"
+      },
+      {
+        "title": "Testing",
+        "description": "Each product is verified at all testing levels. We combine exploratory testing and automation. Applying the BDD approach allows us to deliver quality products that meet business goals"
+      },
+      {
+        "title": "24/7 Support",
+        "description": "Technical support service operates 24 hours a day, 7 days a week. We value our clients and are always happy to help"
+      }
+    ]
+  },
+  "stacks": {
+    "title": "Technology stack",
+    "stacksItems": [
+      {
+        "title": "Presentation",
+        "descriptions": ["Angular 2+", "Vue JS", "JSF2 (Primefaces)", "Typescript", "JavaScript"]
+      },
+      {
+        "title": "Architectural patterns",
+        "descriptions": ["SOA", "Batch Processing", "Multithreading", "NIO"]
+      },
+      {
+        "title": "Supported interfaces",
+        "descriptions": [
+          "HTTP/HTTPS",
+          "REST",
+          "SOAP/XML",
+          "JSON",
+          "Google Protobuf",
+          "AMQP (Rabbit)"
+        ]
+      },
+      {
+        "title": "Database",
+        "descriptions": ["Oracle 11g/12c", "PostgreSQL", "MSSQL", "MySQL"]
+      },
+      {
+        "title": "Logic and data access",
+        "descriptions": ["Java8", "Spring Framework", "JPA/Hibernate", "Grizzly"]
+      },
+      {
+        "title": "Web / Application server",
+        "descriptions": [
+          "Oracle WebLogic Server 12c",
+          "Wild Fly",
+          "Nginx",
+          "Oracle HTTP Server 12c",
+          "Tomcat"
+        ]
+      }
+    ]
+  },
+  "contacts": {
+    "title": "Contacts",
+    "tel": {
+      "title": "Phone",
+      "showNumber": "+375 (232) 34-06-81",
+      "linkNumber": "+375232340681"
+    },
+    "fax": {
+      "title": "Fax",
+      "showNumber": "+375 (232) 34-06-84",
+      "linkNumber": "+375232340684"
+    },
+    "address": {
+      "title": "Address",
+      "info": "Intervale-Gomel LLC, 246050, Belarus, Gomel, Kirova Street, 32 A"
+    }
+  },
+  "footer": {
+    "title": "© Intervale, 2009-{0}. All rights reserved"
+  }
+}
